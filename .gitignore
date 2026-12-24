@@ -1,0 +1,5 @@
+/bin/
+.DS_Store
+/.idea/
+# The JetBrains license does not allow redistributing the server.
+/jetbrains.goland-server-*/
